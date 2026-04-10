@@ -5,7 +5,7 @@
     <modelVersion>4.0.0</modelVersion>
 
     <groupId>ar.unrn</groupId>
-    <artifactId>TP 2 - Diseño y JUnit</artifactId>
+    <artifactId>tp2-diseno-junit</artifactId>
     <version>1.0-SNAPSHOT</version>
 
     <properties>
@@ -20,16 +20,18 @@
             <artifactId>mysql-connector-j</artifactId>
             <version>9.0.0</version>
         </dependency>
+
         <dependency>
             <groupId>org.junit.jupiter</groupId>
             <artifactId>junit-jupiter</artifactId>
             <version>5.11.0</version>
             <scope>test</scope>
         </dependency>
+
         <dependency>
             <groupId>org.simplejavamail</groupId>
             <artifactId>simple-java-mail</artifactId>
-            <version>8.12.2</version> <!-- or the latest version -->
+            <version>8.12.2</version>
         </dependency>
     </dependencies>
 
