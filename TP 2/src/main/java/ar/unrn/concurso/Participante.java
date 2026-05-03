@@ -5,7 +5,7 @@ import java.util.Objects;
 public class Participante {
     private String nombre;
     private String dni;
-    private String email = "your.recipient@email.com";
+    private String email = "salazaragustina24@gmail.com";
     private String idParticipante;
     private int puntosGanados;
 

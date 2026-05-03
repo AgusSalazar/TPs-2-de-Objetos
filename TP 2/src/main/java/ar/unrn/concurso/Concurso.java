@@ -13,16 +13,6 @@ public class Concurso {
     private Notificador notificador;
     private String idConcurso;
 
-    public Concurso(String nombre, LocalDate fechaInicio, LocalDate fechaLimite, String idConcurso){
-        verificarNombre(nombre);
-        verificarIdConcurso(idConcurso);
-        this.nombre = nombre;
-        this.fechaInicio = fechaInicio;
-        this.fechaLimite = fechaLimite;
-        this.idConcurso = idConcurso;
-        inscriptos = new ArrayList<>();
-    }
-
     //Inyeccion de la dependencia de registros de inscripcion y mail trap
     public Concurso(String nombre, LocalDate fechaInicio, LocalDate fechaLimite, RegistroDeInscripcion registro, Notificador notificador, String idConcurso){
         verificarIdConcurso(idConcurso);
@@ -34,18 +24,6 @@ public class Concurso {
         this.idConcurso = idConcurso;
         inscriptos = new ArrayList<>();
     }
-
-    //Inyeccion de la dependencia de registros de inscripcion
-    public Concurso(String nombre, LocalDate fechaInicio, LocalDate fechaLimite, RegistroDeInscripcion registro, String idConcurso){
-        verificarIdConcurso(idConcurso);
-        this.nombre = nombre;
-        this.fechaInicio = fechaInicio;
-        this.fechaLimite = fechaLimite;
-        this.registro = registro;
-        this.idConcurso = idConcurso;
-        inscriptos = new ArrayList<>();
-    }
-
 
     public int cantInscriptos(){
         return inscriptos.size();
